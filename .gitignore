@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# FAISS / vector store
+vectorstore/
+
+# OS files
+.DS_Store
+Thumbs.db
